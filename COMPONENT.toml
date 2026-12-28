@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-umask"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "SigmaOS umask component"

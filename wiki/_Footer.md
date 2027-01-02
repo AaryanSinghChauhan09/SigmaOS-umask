@@ -1,0 +1,1 @@
+**SigmaOS-umask** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-umask) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-umask/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)

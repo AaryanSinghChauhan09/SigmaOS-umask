@@ -1,6 +1,7 @@
 ## SigmaOS-umask
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-umask — Development Plan
 - [umask_Wiki](umask_Wiki.md) — SigmaOS-umask Component Wiki
 
 ## Fleet
